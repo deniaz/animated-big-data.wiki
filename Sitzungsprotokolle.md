@@ -8,3 +8,10 @@
 * 1. Hälfte der Arbeit besteht aus lesen und analyse von Literatur, 2. Hälfte aus der Entwicklung eines POCs. Die Evaluation der Arbeit wird durch einen Usability Test gemacht
 * Nächste Besprechung am 2.10.2015
 * Grundsätzlich alle zwei Woche Treffen, jede andere Woche Status per Mail
+
+# 2. Oktober 2015
+Vorläufige Fragen:
+* Ist/Soll Aufwände in Dokumentation?
+* Vorstellung Dokumentation von Verantwortlichkeiten
+* Vorstellung Risikoabschätzung
+* Management Summary
