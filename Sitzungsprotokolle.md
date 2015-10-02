@@ -15,3 +15,9 @@ Vorläufige Fragen:
 * Vorstellung Dokumentation von Verantwortlichkeiten
 * Vorstellung Risikoabschätzung
 * Management Summary
+
+Traktanden:
+* Offene Fragen beantworten
+* Vorgehen besprechen
+* Timeline besprechen
+* Dokumentstruktur besprechen
