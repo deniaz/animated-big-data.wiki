@@ -1,4 +1,6 @@
 # 22. September 2015
+
+## Protokoll
 * Primäre Aufgabe ist Suche eines passenden Algorithmus zur Animation und Visualisierung von Graphen
 * Datensätze werden später durch Herrn Glatz ausgegeben
 * Probleme bei bestehender Lösung: da einzelne Frames ist die vorherige Position von Nodes nicht bekannt.
@@ -10,14 +12,17 @@
 * Grundsätzlich alle zwei Woche Treffen, jede andere Woche Status per Mail
 
 # 2. Oktober 2015
-Vorläufige Fragen:
+## Vorläufige Fragen:
 * Ist/Soll Aufwände in Dokumentation?
 * Vorstellung Dokumentation von Verantwortlichkeiten
 * Vorstellung Risikoabschätzung
 * Management Summary
 
-Traktanden:
+## Traktanden:
 * Offene Fragen beantworten
 * Vorgehen besprechen
 * Timeline besprechen
 * Dokumentstruktur besprechen
+
+## Protokoll
+tbd.
