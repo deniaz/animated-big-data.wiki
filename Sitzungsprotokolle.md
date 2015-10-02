@@ -13,16 +13,42 @@
 
 # 2. Oktober 2015
 ## Vorläufige Fragen:
-* Ist/Soll Aufwände in Dokumentation?
-* Vorstellung Dokumentation von Verantwortlichkeiten
-* Vorstellung Risikoabschätzung
-* Management Summary
+* Ist/Soll Aufwände in Dokumentation? *wie in SE-Arbeit von Peter*
+* Vorstellung Dokumentation von Verantwortlichkeiten *wie in SE-Arbeit, bei Algos Person hinschreiben*
+* Management Summary *Gleich wie Abstract aber länger (5 Seiten). Ansprechperson: Informatik-Dozent
 
 ## Traktanden:
-* Offene Fragen beantworten
-* Vorgehen besprechen
-* Timeline besprechen
-* Dokumentstruktur besprechen
+* [X] Offene Fragen beantworten
+* [X] Vorgehen besprechen
+* [X] Timeline besprechen
+* [X] Dokumentstruktur besprechen
 
 ## Protokoll
-tbd.
+* Usability Test als eine Art Experten-Interview mit Alex/Sabrina ist ok
+** Usability Test unkritisch, primär nur Validierung der Ergebnisse
+* agil ist schwierig da keine Erfahrung mit der Thema, aber ist ok zum so fortfahren
+* Zeitreporting/-tracking wird so gemacht wie im SE-Projekt von Peter (Excel mit Auswertungen)
+* Abstract Ansprechgruppe sind Personen ohne Vorwissen zur Arbeit - soll einen Eindruck vermitteln (Umfang: 1 Seite) 
+* Management Summary thematisch das selbe wie Abstract aber ausführlicher (Umfang: 5 Seiten). **Ansprechgruppe: Informatik-Dozenten**
+* Netzwerk-Daten erhalten. Sind nicht anonymisiert aber Privatsphärenrelevant. Resultate zur Veröffentlichung in Arbeit **müssen anonymisiert** sein -> keine IP!
+* FIM mit unterschiedlichen Schwellwerten wurde bereits gemacht -> kein Rohdaten, bereits gemined.
+* Script, Docs, Bilder, etc. sind ebenfalls übergeben worden
+* Graphen wurden als Hytersis (Schwellwerten) gemacht.
+
+## Tasks
+* [ ] Senden des Berichts (hinsichtlich Struktur und Gantt) an Herrn Glatz
+* [ ] Nächste Besprechung 09.10.2015 um 12:30 Uhr. Am 16.10.2015 Status-Update per Mail, da Herr Glatz verhindert ist.
+* [ ] Termin-Reservierung von Alex/Sabrina für Usability Test/UX Expertise.
+
+# 09.10.2015
+## Fragen
+tbd
+
+## Traktanden
+tbd
+
+## Protokoll
+tbd
+
+## Tasks
+tbd
