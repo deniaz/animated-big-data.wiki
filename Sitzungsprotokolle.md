@@ -45,7 +45,7 @@
 tbd
 
 ## Traktanden
-tbd
+* [ ] Geplante Abwesenheiten (deniaz 23.10. (Firmenweiterbildung), 4.12. (Konferenz))
 
 ## Protokoll
 tbd
