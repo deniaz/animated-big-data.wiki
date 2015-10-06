@@ -38,7 +38,7 @@
 ## Tasks
 * [ ] Senden des Berichts (hinsichtlich Struktur und Gantt) an Herrn Glatz
 * [ ] Nächste Besprechung 09.10.2015 um 12:30 Uhr. Am 16.10.2015 Status-Update per Mail, da Herr Glatz verhindert ist.
-* [ ] Termin-Reservierung von Alex/Sabrina für Usability Test/UX Expertise.
+* [X] Termin-Reservierung von Alex/Sabrina für Usability Test/UX Expertise.
 
 # 09.10.2015
 ## Fragen
