@@ -45,14 +45,24 @@
 tbd
 
 ## Traktanden
-* [ ] Geplante Abwesenheiten (Robert 23.10. (Firmenweiterbildung), 4.12. (Konferenz))
-* [ ] Dokumentation Feedback
-* [ ] Auftraggeber
-* [ ] Algorithmus-Evaluation schwieriger als erwartet, da Mangel an Vorwissen (z.B. Constraints)
-* [ ] Die Algorithmen betreffen Konstruktion von Graphen, z.T. 100 Iterationen -> nicht machbar bei jeder Veränderung. Daher beschriebenes Vorgehen von E. Glatz (show/hide). Algorithmen behandeln Animation/Veränderung nicht, daher schwer evaluierbar.
+* [X] Geplante Abwesenheiten (Robert 23.10. (Firmenweiterbildung), 4.12. (Konferenz))
+* [X] Dokumentation Feedback -> Projektmgmt in Anhang, da "Technischer Bericht" stand-alone verlangt wird.
+* [X] Auftraggeber
+* [X] Algorithmus-Evaluation schwieriger als erwartet, da Mangel an Vorwissen (z.B. Constraints)
+* [X] Die Algorithmen betreffen Konstruktion von Graphen, z.T. 100 Iterationen -> nicht machbar bei jeder Veränderung. Daher beschriebenes Vorgehen von E. Glatz (show/hide). Algorithmen behandeln Animation/Veränderung nicht, daher schwer evaluierbar.
 
 ## Protokoll
-tbd
+- Bei Abwesenheiten Besprechungen nur zu Zweit (keine virtuelle Teilnahme)
+- Infos: Wer hat wieviel gearbeitet, wie konnte Planung eingehalten werden und falls Nicht-Einhaltung; warum? Soll/Ist-Auswertung. Projekt-Rückblick enorm wichtig (mit Begründungen). 
+- Grobste Zeitabstufung Meilenstein.
+- Auftraggeber weg lassen
+- Constraint-Ding mit ZeitAufwand-Abgetan. Hierarchies Lesen mit Abstract. Anhand Eigenschaften und Abstract entscheiden ob weiter.
+- Graph Layout weg stellen, die nicht für Animierung vorgesehen. Start Punkte «Online hierarchical graph drawing» von da aus via Related Works.
+- Bei Findung von Algo mit Code (D3?) Aufgabenstellung modifizierbar, dahin die Machbarkeit zu zeigen. Knackpunkt bei Nicht-Eignung viel Zeit verbraten. Nur Erkenntnis "klappt nicht". Ergebnis kann sein "geht schon, aber nicht perfekt" -> kann man machen, muss aber gut dokumentiert werden. Auf etwas gutes aufbauen, muss das Gute gut dokumentiert und recherchiert sein.
+- http://link.springer.com/chapter/10.1007/3-540-45848-4_19
+- Inkrementelle Forschung ist Schemenhafte Vorstellung als Suche im Halbdunkeln
+- Research Code
+- Requirements müssen definiert werden.
 
 ## Tasks
 tbd
