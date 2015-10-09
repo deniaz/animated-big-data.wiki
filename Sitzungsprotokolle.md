@@ -36,7 +36,7 @@
 * Graphen wurden als Hytersis (Schwellwerten) gemacht.
 
 ## Tasks
-* [ ] Senden des Berichts (hinsichtlich Struktur und Gantt) an Herrn Glatz
+* [X] Senden des Berichts (hinsichtlich Struktur und Gantt) an Herrn Glatz
 * [ ] Nächste Besprechung 09.10.2015 um 12:30 Uhr. Am 16.10.2015 Status-Update per Mail, da Herr Glatz verhindert ist.
 * [X] Termin-Reservierung von Alex/Sabrina für Usability Test/UX Expertise.
 
@@ -46,6 +46,10 @@ tbd
 
 ## Traktanden
 * [ ] Geplante Abwesenheiten (Robert 23.10. (Firmenweiterbildung), 4.12. (Konferenz))
+* [ ] Dokumentation Feedback
+* [ ] Auftraggeber
+* [ ] Algorithmus-Evaluation schwieriger als erwartet, da Mangel an Vorwissen (z.B. Constraints)
+* [ ] Die Algorithmen betreffen Konstruktion von Graphen, z.T. 100 Iterationen -> nicht machbar bei jeder Veränderung. Daher beschriebenes Vorgehen von E. Glatz (show/hide). Algorithmen behandeln Animation/Veränderung nicht, daher schwer evaluierbar.
 
 ## Protokoll
 tbd
