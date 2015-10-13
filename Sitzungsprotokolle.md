@@ -53,16 +53,14 @@ tbd
 
 ## Protokoll
 - Bei Abwesenheiten Besprechungen nur zu Zweit (keine virtuelle Teilnahme)
-- Infos: Wer hat wieviel gearbeitet, wie konnte Planung eingehalten werden und falls Nicht-Einhaltung; warum? Soll/Ist-Auswertung. Projekt-Rückblick enorm wichtig (mit Begründungen). 
-- Grobste Zeitabstufung Meilenstein.
-- Auftraggeber weg lassen
-- Constraint-Ding mit ZeitAufwand-Abgetan. Hierarchies Lesen mit Abstract. Anhand Eigenschaften und Abstract entscheiden ob weiter.
-- Graph Layout weg stellen, die nicht für Animierung vorgesehen. Start Punkte «Online hierarchical graph drawing» von da aus via Related Works.
-- Bei Findung von Algo mit Code (D3?) Aufgabenstellung modifizierbar, dahin die Machbarkeit zu zeigen. Knackpunkt bei Nicht-Eignung viel Zeit verbraten. Nur Erkenntnis "klappt nicht". Ergebnis kann sein "geht schon, aber nicht perfekt" -> kann man machen, muss aber gut dokumentiert werden. Auf etwas gutes aufbauen, muss das Gute gut dokumentiert und recherchiert sein.
-- http://link.springer.com/chapter/10.1007/3-540-45848-4_19
-- Inkrementelle Forschung ist Schemenhafte Vorstellung als Suche im Halbdunkeln
-- Research Code
-- Requirements müssen definiert werden.
+- Infos: Wer hat wieviel gearbeitet, wie konnte Planung eingehalten werden und falls Nicht-Einhaltung; warum? Soll/Ist-Auswertung. Projekt-Rückblick ist enorm wichtig (mit Begründungen warum gibt es Soll/Ist-Differenzen). 
+- Grobste Zeitabstufung: Meilenstein.
+- Auftraggeber kann in der Dok-Vorlage weg gelassen werden
+- Schwierigkeiten bei Algorithmus-Evaluation wurden diskutiert. Es muss (sehr) früh abgewogen werden, ob sich der zeitliche Aufwand für das Paper lohnt, dafür ist das hierarchische Lesen enorm wichtig (Abstract -> Intro -> Conclusion). Anhand der Eigenschaften/Requirements und des Abstracts soll schon entschieden werden, ob der Algoritmus weiter verfolgt wird.
+- Grundsätzlich fallen alle Graph Layout Algorithmen weg, die nicht für die Animation ausgelegt sind. **Als (neuer) Startpunkt für die Recherche kann das Paper «[Online hierarchical graph drawing](http://link.springer.com/chapter/10.1007/3-540-45848-4_19)» gewählt werden - von da aus via Related Works.**
+- **Die Aufgabenstellung ist dahingehend modifizierbar, dass beim Finden eines Algorithmus mit Code-Beispielen mittels Research Code die Machbarkeit gezeigt werden kann.** Knackpunkt dabei ist, dass bei Nicht-Eignung des Algorithmus sehr viel Zeit verbraucht wird für die Erkenntnis "ist nicht machbar". Ein besserer Output ist "geht schon, ist aber nicht optimal". Mit einem solchen Ergebnis kann man weiterfahren, **es muss aber zwingend so dokumentiert werden.**
+- Man muss auf etwas *gutes* aufbauen. Ob etwas *gut* ist, ist daran zu erkennen wie gut es dokumentiert und recherchiert ist.
+- Die inkrementelle Forschung ist wie eine Suche im Halbdunkeln, man hat nur eine schemenhafte Vorstellung des Ergebnisses
+- **Requirements müssen definiert werden**
 
 ## Tasks
-tbd
