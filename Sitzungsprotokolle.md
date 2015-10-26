@@ -83,3 +83,9 @@ Weiteres Vorgehen:
 
 
 # 30. Oktober 2015
+## Traktanden
+- [ ] Meilenstein-Planung
+- [ ] DOT - JSON Datenkonvertierung
+- [ ] Generierung Zeitachse aus Demo-Daten
+
+## Protokoll
