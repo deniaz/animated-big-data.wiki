@@ -64,3 +64,19 @@ tbd
 - **Requirements müssen definiert werden**
 
 ## Tasks
+
+# 23. Oktober 2015
+
+## Protokoll
+- Mit Dynagraph wird nicht weitergearbeitet, da wir keine Hierarchie in unseren Daten haben
+- Das Force-Layout hat mit folgenden Überlegungen einiges an Potential:
+  * das Gewicht der Knoten muss variabel sein, damit sich grössere Knoten langsamer verschieben als kleinere
+  * Knoten müssen wieder an der selben Stelle auftreten, wo sie schon waren (vor dem Ausblenden)
+  * eine Möglichkeit wäre auch Knoten nicht auszublenden sondern nur sehr klein werden zu lassen, wenn sie später nochmals vorkommen sollen
+
+- Graph muss ca. 50 Knoten vernünftig darstellen können.
+
+Weiteres Vorgehen:
+- Zeitplan überarbeiten => und an Herr Glatz schicken
+- Einfachen Force-Layout, für welchen es beretis Code gibt, verwenden und anpassen
+- zu Beginn einfache Szenarien (Testdaten) verwenden und später ausbauen
