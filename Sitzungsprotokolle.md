@@ -80,3 +80,6 @@ Weiteres Vorgehen:
 - Zeitplan überarbeiten => und an Herr Glatz schicken
 - Einfachen Force-Layout, für welchen es beretis Code gibt, verwenden und anpassen
 - zu Beginn einfache Szenarien (Testdaten) verwenden und später ausbauen
+
+
+# 30. Oktober 2015
