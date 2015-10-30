@@ -87,5 +87,9 @@ Weiteres Vorgehen:
 - [ ] Meilenstein-Planung
 - [ ] DOT - JSON Datenkonvertierung
 - [ ] Generierung Zeitachse aus Demo-Daten
+- [ ] Besprechung Issues mit D3.js
+- [ ] Terminologie
+- [ ] Abgabe nächste Woche Zwischenstand für Review/Feedback?
+
 
 ## Protokoll
