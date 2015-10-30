@@ -84,12 +84,38 @@ Weiteres Vorgehen:
 
 # 30. Oktober 2015
 ## Traktanden
-- [ ] Meilenstein-Planung
-- [ ] DOT - JSON Datenkonvertierung
-- [ ] Generierung Zeitachse aus Demo-Daten
-- [ ] Besprechung Issues mit D3.js
-- [ ] Terminologie
-- [ ] Abgabe nächste Woche Zwischenstand für Review/Feedback?
+- [X] Meilenstein-Planung
+- [X] DOT - JSON Datenkonvertierung
+- [X] Generierung Zeitachse aus Demo-Daten
+- [X] Besprechung Issues mit D3.js
+- [X] Terminologie
+- [X] Abgabe nächste Woche Zwischenstand für Review/Feedback?
 
+## Protokoll
+- Die vorgeschlagene Planung mit dem Auslassen der Technologie-Evaluation aufgrund getroffener Entscheidungen ist so in Ordnung
+- Die chronologischen Daten sind in verschiedene Files aufgesplittet. Erkennbar ist das Interval im Dateinamen (`YYYYmmdd.HHiiss`)
+- Exkurs zu Bericht: Abstract und Management Summary sind quasi Interesse-fänger. Die Introduction beschreibt Voraussetzungen. Der Bericht enthält dann Ideen, Prinzipien und Entscheide.
+- Wichtig bei der Dokumentation ist das Festhalten der Grundfunktion- und Idee von D3.js und des Proof of Concepts
+- Im Bericht muss keine Detail/Code-Dokumentation vorhanden sein - wichtiger sind Entscheide und Ausnahmen (wieso X anstatt wie üblich Y)
+- in der Praxis sind Projekt-Kommunikation und -Dokumentation entscheidend. Ohne diese zwei Faktoren, funktioniert nichts.
+- Bei Force Layout soll geprüft werden, ob die Grösse eines Knoten dessen Abstossungskraft (negative Anziehung) beeinflussen kann
+- Das Problem von Kanten-Überschneidungen muss gelöst werden. Allenfalls kann es Probleme mit initial versteckten Subgraphen geben
+- Initiale Knoten-Verteilung mit dem Force Layout von D3 ist suboptimal. Muss besser gehen -> Research
+- Sollen Knoten im Graphen eingeordnet/platziert werden obwohl sie nicht existieren? Muss evaluiert und experimentiert werden
+- Experimente von Vorarbeiten und Evaluation müssen in Bericht einfliessen
+- Zwischenschritte und Entwicklungsprozesse sind auch Teil der Arbeit
+- Nächstes Treffen in 14 Tagen (13. November 2015, 12:00 Uhr in der Cafeteria), Bewertungskriterien als Traktande
+- Bewertungen haben fünf Krtierien: Organisation, Bericht, Analyse, Entwurf und Umsetzung
+- *Analyse* ist die Identifikation und Beschreibung von Problemen, inklusive was für Lösungen gibt es bereits und was fehlt
+-- beispielsweise das Problem der Überschneidung von Knoten. Das Problem Statement ist es, eine Lösung ohne Überschneidungen zu finden
+-- Übergeordnetes Ziel ist es, eine schöne Animation zu erreichen. Es gibt aber diverse Problemfelder
+-- Bei zu vielen Problemfeldern kann aufgrund Zeitmangels der Fokus auf einzelne Probleme gelegt werden
+- *Entwurf* ist die Ideenentwicklung für gute Lösungen
+- *Umsetzung* ist die Umsetzung und die Bewertung der eigenen Lösung. Der Research Code hat bei dieser Arbeit ebenfalls hohen Stellenwert. Bewertet wird auch die eigene Meinungsbildung der entwickelten Lösung.
+
+# 13. November 2015
+## Traktanden
+- [ ] Bewertungsbogen
+- [ ] Zwischenstand Bericht
 
 ## Protokoll
