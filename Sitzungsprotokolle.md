@@ -89,7 +89,7 @@ Weiteres Vorgehen:
 - [ ] Generierung Zeitachse aus Demo-Daten
 - [ ] Besprechung Issues mit D3.js
 - [ ] Terminologie
-- [ ] Abgabe nächste Woche Zwischenstand für Review/Feedback?
+- [ ] Abgabe nächste Woche Zwischenstand für Review/Feedback?
 
 
 ## Protokoll
