@@ -115,7 +115,16 @@ Weiteres Vorgehen:
 
 # 13. November 2015
 ## Traktanden
-- [ ] Bewertungsbogen
-- [ ] Zwischenstand Bericht
+- [X] Bewertungsbogen
+- [ ] ~~Zwischenstand Bericht~~
 
 ## Protokoll
+* Peter demonstriert Verkleinerung der Nodes als Alternative zum Verstecken der NOdes
+* Erneute Kritik an Überschneidungen und Kollisionen. Leider wurde noch keine valable Lösung gefunden.
+* Frage an Herr Glatz bzgl. Zitierung bei Zusammenfassung von Papern. Hier soll in einem Einführungstext die Referenz gezeigt werden.
+* Zitate in der Dokumentation sollen im IEEE-Stil eingepflegt werden
+* Projekt-Methodik gehört in den technischen Bericht
+* Besprechung Bewertung:
+** Analyse: wurden Probleme und schwierige Punkte erkannt? Was ist die Ausgangssituation, was ist das exakte Problem? Wichtig: Identifikation der wesentlichen Probleme
+** Entwurf: Was wurde herausgefunden? Wichtig ist die Lösungsfindung. Evaluation und eigene Ideen, ausserdem Originalität der Lösung.
+** Realisierung: Wichtig ist die Erstellung eines guten Konzepts, Proof Of Concept. Welche Probleme wurden mit dem POC gelöst? In welche Richtung muss weiter gearbeitet werden?
