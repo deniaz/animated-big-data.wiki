@@ -128,3 +128,34 @@ Weiteres Vorgehen:
 ** Analyse: wurden Probleme und schwierige Punkte erkannt? Was ist die Ausgangssituation, was ist das exakte Problem? Wichtig: Identifikation der wesentlichen Probleme
 ** Entwurf: Was wurde herausgefunden? Wichtig ist die Lösungsfindung. Evaluation und eigene Ideen, ausserdem Originalität der Lösung.
 ** Realisierung: Wichtig ist die Erstellung eines guten Konzepts, Proof Of Concept. Welche Probleme wurden mit dem POC gelöst? In welche Richtung muss weiter gearbeitet werden?
+
+# 20. November 2015
+## Protokoll
+# Protokoll
+- Überschrift Technischer Bericht ist keine Vorgabe per-se
+- Technischer Bericht bezieht sich auf die Art des Berichts
+- Keine Präferenzen bzgl. Linksbündig, **Blocksatz**. Blocksatz mit automatischer Silbentrennung und gute Font. Silbentrennung im Notfall händisch machen (zur Layout-Verbesserung).
+- Peter zeigt und erklärt verschiedene Varianten der Kollisionsdetektion
+- Robert zeigt Sortierungsbeispiele der Nodes
+- Eine Möglichkeit ist Berechnung von Überschneidungen, algorithmisch -> mehrere Iterationen
+- Denkbar wären einheitliche Vertices mit unterschiedlichen Farben
+- Peter will User-controlled Ablaufgeschwindigkeitssteuerung
+- Dokumentation der Problemen inkl. Lösungsfindung
+- Schwierigkeit Identifikation Probleme, muss Lösungen geben sonst gäbe es keine gute Graphenlayouts
+- Herr Glatz sagt es ist zwar zu spät, aber wäre besser gewesen auf basierende Algos zu setzen. Graph-Layout garantiert nicht niedrige Überschneidungszahl
+- Sagt ist klar, dass Sortierung der Knoten einen Einfluss hat
+- Peter will initiale Positionierung mit geben
+- Wir sollen Knoten händisch einsetzen, und den Rest hinzufügen -> Finden einer Heuristik
+- Herr Glatz empfiehlt Frequenzen händisch (geschickt platzieren). Einzelne Attribute als Äste platzieren, multi-Attribute geschickt in die Mitte. Überschneidungen sind nicht verboten, sondern Reduzierung ist anzustreben.
+- Sieht kniffliges Problem bei Bewertung der Arbeit. Kreativität bei Lösungsfindung
+- Experimentierumgebung mit Plugin-Schnittstelle für Algorithmus
+- Beobachtung aus Verfahren dokumentieren und Schlussfolgerungen ableiten
+- In der Gruppe diskutierte Ansätze dokumentieren
+- Definition des Arbeitsresultat, muss dokumentiert sein
+
+# 27. November 2015
+## Traktanden
+- [ ] Dokumentation besprechen
+- [ ] Deliverable besprechen
+
+## Protokoll
