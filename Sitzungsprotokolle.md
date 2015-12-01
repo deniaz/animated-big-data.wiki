@@ -159,6 +159,6 @@ Ausgefallen aufgrund von Krankheit Prof. Glatz
 
 ## 4. Dezember 2015
 ## Traktanden
-[ ] - Als dokumentierte Algorithmen müssen der bereits dokumentierte, das Verkleinern der Nodes und die beiden in Arbeit reichen.
-[ ] - Das Feedback zur Arbeit klingt grundsätzlich positiv, ist das so?
-[ ] - Verlängerung ist für uns grundsätzlich okay, aber was bedeutet "inoffiziell" genau? Wenn Doku-Abgabe am 18.12. ist, lohnt sich dann Verlängerung überhaupt?
+- [ ] Als dokumentierte Algorithmen müssen der bereits dokumentierte, das Verkleinern der Nodes und die beiden in Arbeit reichen.
+- [ ] Das Feedback zur Arbeit klingt grundsätzlich positiv, ist das so?
+- [ ] Verlängerung ist für uns grundsätzlich okay, aber was bedeutet "inoffiziell" genau? Wenn Doku-Abgabe am 18.12. ist, lohnt sich dann Verlängerung überhaupt?
