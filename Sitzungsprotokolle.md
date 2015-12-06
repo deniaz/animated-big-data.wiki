@@ -195,3 +195,4 @@ Ausgefallen aufgrund von Krankheit Prof. Glatz
 
 # 11. Dezember 2015
 ## Traktanden
+[] wie viele ausgedruckte Exemplare des Technischen Berichtes müssen angefertigt werden?
