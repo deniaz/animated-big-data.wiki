@@ -164,3 +164,16 @@ Ausgefallen aufgrund von Krankheit Prof. Glatz
 - [x] Verlängerung ist für uns grundsätzlich okay, aber was bedeutet "inoffiziell" genau? Wenn Doku-Abgabe am 18.12. ist, lohnt sich dann Verlängerung überhaupt?
 
 ## Protokoll
+- das Feedback von Herr Glatz ist grundsätzlich positiv
+- die Abgabe der Arbeit auf CD ist neu und Herr Glatz wusste bis anhin nichts davon
+
+- aufgrund der gewährten inoffiziellen Zeitverlängerung wird die Abgabe folgendermassen statt finden:
+  - alle geforderten Unterlagen, wie CD, Bericht, ... werden ordnungsgemäss abgegeben (obwohl die Endfassung noch nicht fertig ist)
+  - das Abstract wird ebenfalls erfasst
+  - die Arbeit wird als geheim eingestuft, damit niemand die unfertige Version zu gesicht bekommt
+  - nach der definitiven Abgabe wird Herr Glatz alle Kopieen in der Ablage durch die finale Version austauschen
+  - Herr Glatz wird die erste Abgabe bei der Bewertung nicht berücksichtigen
+
+- vor dem 18. Dezember wird primär an den Experimenten weitergearbeitet, um das Abstract möglichst bei der ersten Abgabe in der finalen Version veröffentlichen zu können
+
+- in der Verlängerungszeit wird dann die Dokumentation für die definitive Abgabe fertig gestellt
