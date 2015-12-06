@@ -177,3 +177,21 @@ Ausgefallen aufgrund von Krankheit Prof. Glatz
 - vor dem 18. Dezember wird primär an den Experimenten weitergearbeitet, um das Abstract möglichst bei der ersten Abgabe in der finalen Version veröffentlichen zu können
 
 - in der Verlängerungszeit wird dann die Dokumentation für die definitive Abgabe fertig gestellt
+- das Experiment, bei welchem die Attribute in der Mitte angeordnet werden, wurde besprochen
+  - ein einfaches, aber gutes Layout mit Potential
+- Verbesserungen:
+  - Platz sparen:
+    - Attribute mit nur einem Link nicht in die Mitte => oberhalb / unterhalb der Frequencies eine neue Zeile mit Attributen einbauen
+	- Attribute nur so breit, wie der Tex es erfordert
+	- Text der Attribute auf zwei Zeilen aufteilen
+  - Frequencis: grössere Schrift, kleinerer Radius, Prozentwert weniger Stellen
+  
+- Das zweite Experiment wird im nächsten Meeting besprochen  
+  
+- Für eine Erfolgreiche Arbeit müssen zu den bereits bestehenden Experimenten noch ein bis zwei zusätzliche Experimente durchgeführt werden
+  => das bedeutet nicht, dass ein komplett neuer Algorithmus entwickelt werden muss, die oben genannten Änderungen zählen auch als Experiment
+  
+- nächstes Meeting am 11. Dezember
+
+# 11. Dezember 2015
+## Traktanden
