@@ -196,3 +196,7 @@ Ausgefallen aufgrund von Krankheit Prof. Glatz
 # 11. Dezember 2015
 ## Traktanden
 - [ ] wie viele ausgedruckte Exemplare des Technischen Berichtes müssen angefertigt werden?
+- [ ] reicht es, wenn das A0-Poster nach dem 18.12 abgegeben wird?
+- [ ] ist es ok, wenn die aktuelle Version des Berichts (unbearbeitet seit letzter kontrolle) auf der CD ist?
+- [ ] CD wird als vertraulich gekennzeichnet, damit der unfertige Inhalt nicht auf eprints publiziert wird.
+- [ ] Abstract bis am 15.12.2015 erfasst (für Betreuer zur Kontrolle freigegeben)
