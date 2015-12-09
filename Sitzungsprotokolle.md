@@ -195,6 +195,7 @@ Ausgefallen aufgrund von Krankheit Prof. Glatz
 
 # 11. Dezember 2015
 ## Traktanden
+- [ ] wann, wo, und wie (post oder persönlich) soll die Arbeit abgegeben werden?
 - [ ] wie viele ausgedruckte Exemplare des Technischen Berichtes müssen angefertigt werden?
 - [ ] reicht es, wenn das A0-Poster nach dem 18.12 abgegeben wird?
 - [ ] ist es ok, wenn die aktuelle Version des Berichts (unbearbeitet seit letzter kontrolle) auf der CD ist?
