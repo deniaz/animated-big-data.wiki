@@ -195,9 +195,26 @@ Ausgefallen aufgrund von Krankheit Prof. Glatz
 
 # 11. Dezember 2015
 ## Traktanden
-- [ ] wann, wo, und wie (post oder persönlich) soll die Arbeit abgegeben werden?
-- [ ] wie viele ausgedruckte Exemplare des Technischen Berichtes müssen angefertigt werden?
-- [ ] reicht es, wenn das A0-Poster nach dem 18.12 abgegeben wird?
-- [ ] ist es ok, wenn die aktuelle Version des Berichts (unbearbeitet seit letzter kontrolle) auf der CD ist?
-- [ ] CD wird als vertraulich gekennzeichnet, damit der unfertige Inhalt nicht auf eprints publiziert wird.
-- [ ] Abstract bis am 15.12.2015 erfasst (für Betreuer zur Kontrolle freigegeben)
+- [X] wann, wo, und wie (post oder persönlich) soll die Arbeit abgegeben werden? -> am **5.1.2016** persönlich oder ins Fach
+- [X] wie viele ausgedruckte Exemplare des Technischen Berichtes müssen angefertigt werden?
+- [X] reicht es, wenn das A0-Poster nach dem 18.12 abgegeben wird? -> PDF per E-Mail bis 5.1.2016 oder besser schon vorher
+- [X] ist es ok, wenn die aktuelle Version des Berichts (unbearbeitet seit letzter kontrolle) auf der CD ist? Ja -> **vertraulich!**
+- [X] CD wird als vertraulich gekennzeichnet, damit der unfertige Inhalt nicht auf eprints publiziert wird.
+- [X] Abstract bis am 15.12.2015 erfasst (für Betreuer zur Kontrolle freigegeben)
+
+## Protokoll
+* Peter erklärt Experiment mit “Single Nodes” nicht in der Mitte
+* Beschreibung der Varianten und deren Problemen
+* Herr Glatz sagt nicht perfekte Lösung ist ein Schönheitsfehler, einfach Beispiele auswählen bei denen das klappt. Ziel ist es Idee zu erproben und es ist klar, dass es nicht alles beherrscht und lebt damit.
+* Passt aber so
+* Big Data Challenge, kennt Ziel nicht nur Meta-Ziel
+* Data Filtering noch offen - was ist trivial, was wichtig?
+* Kombination/Relation ist wichtig in Visualisierung
+* Ziel: Auffälligkeit in Netzwerkverkehr erkennen! -> als Beispiel
+* Findet 90°-Wende gut - fast schon begeistert haha
+* Interaktivität im Graphen zum “Abwählen” von uninteressanten Attribute/Subgraphen
+
+* Mit Testdaten spielen für “interessantes” Resultat
+
+## 18. Dezember 2015
+## Traktanden
